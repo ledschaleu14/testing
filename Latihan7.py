@@ -1,6 +1,5 @@
 import streamlit as st
 st.title('Perkenalkan Dirimu')
-step = st.button('Mau?')
 
 if "step" not in st.session_state:
     st.session_state.step = 1
@@ -33,3 +32,4 @@ elif st.session_state.step == 3:
 elif st.session_state.step == 4:
      st.write('Semoga kita bisa berteman >_<')
            
+
